@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE / 系统文件
+.vscode/
+.idea/
+.DS_Store
+
+# 模型权重和检查点（一般不上传）
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+checkpoints/
+logs/
+runs/
+
+# 大文件数据（按需保留或删除）
+*.npy
+*.npz
+*.h5
+*.pkl
